@@ -4,9 +4,15 @@ Welcome to the nku-calendar wiki!
 
 ## Standards：
 
-1. 表名设计要求
+1. [表设计规范](./table-design-standard)
 
-2. 代码格式要求
+2. 代码格式规范
+
+## Project Development
+
+1. 本地部署
+
+2. ...
 
 ## Problems Conquered
 
