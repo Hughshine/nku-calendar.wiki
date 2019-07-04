@@ -20,7 +20,7 @@ Welcome to the nku-calendar wiki!
 
 2. [代码格式规范](./代码格式规范)
 
-3. [git commit log 规范](./git-commit-msg-规范)
+3. [git commit message 规范](./git-commit-msg-规范)
 
 ## Project Development
 
