@@ -24,7 +24,7 @@ Welcome to the nku-calendar wiki!
 
 ## Project Development
 
-1. [本地部署](./本地部署)
+1. [项目本地部署](./项目本地部署)
 
 2. ...
 
