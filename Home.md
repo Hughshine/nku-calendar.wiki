@@ -16,15 +16,15 @@ Welcome to the nku-calendar wiki!
 
 ## Standards：
 
-1. [表设计规范](./table-design-standard)
+1. [表设计规范](./表设计规范)
 
-2. 代码格式规范
+2. [代码格式规范](./代码格式规范)
 
-3. [git commit log 规范](./git-commit-standard)
+3. [git commit log 规范](./git-commit-msg-规范)
 
 ## Project Development
 
-1. [本地部署](./Project-deployment)
+1. [本地部署](./本地部署)
 
 2. ...
 
