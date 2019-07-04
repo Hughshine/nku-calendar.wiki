@@ -4,15 +4,15 @@ Welcome to the nku-calendar wiki!
 
 ## Docs
 
-1. [设计文档](./design-doc)
+1. [设计文档](./设计文档)
 
-2. [实现文档](./develop-doc)
+2. [实现文档](./实现文档)
 
-3. [用户手册](./user-guide)
+3. [用户手册](./用户手册)
 
-4. [部署文档](./deploy-doc)
+4. [部署文档](./部署文档)
 
-5. [项目展示](./project-overview)
+5. [项目展示](./项目展示)
 
 ## Standards：
 
