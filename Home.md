@@ -8,6 +8,8 @@ Welcome to the nku-calendar wiki!
 
 2. 代码格式规范
 
+3. [git commit log 规范](./git-commit-standard)
+
 ## Project Development
 
 1. [本地部署](./Project-deployment)
