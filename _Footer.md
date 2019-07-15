@@ -1,16 +1,15 @@
 # 实现文档
 
-1. 欢迎页面：
-
-   ![](C:\Users\Administrator\Desktop\web开发作业\实现文档\欢迎页面.png)
+## 1. 欢迎页面：
+   ![](https://github.com/Hughshine/nku-calendar/blob/master/wiki%E8%B5%84%E6%BA%90/%E6%9D%8E%E7%91%9E%E5%B3%B0/%E5%AE%9E%E7%8E%B0%E6%96%87%E6%A1%A3/%E6%AC%A2%E8%BF%8E%E9%A1%B5%E9%9D%A2.png)
 
    1. 首先大体布局是套用了模板：
 
-      [下载网站]: https://startbootstrap.com/themes/stylish-portfolio/
+      [下载网站](https://startbootstrap.com/themes/stylish-portfolio/)
    
    2. web\img下的图片来源：
 
-      + [百年南开网站]: http://100.nankai.edu.cn/
+      + [百年南开网站](http://100.nankai.edu.cn/)
    
       + ps制作
    
@@ -18,15 +17,15 @@
    
    3. 导航栏的设计：判断登录状态对应不同的显示
    
-      ![](C:\Users\Administrator\Desktop\web开发作业\实现文档\导航栏1.png)
+      ![](https://github.com/Hughshine/nku-calendar/blob/master/wiki%E8%B5%84%E6%BA%90/%E6%9D%8E%E7%91%9E%E5%B3%B0/%E5%AE%9E%E7%8E%B0%E6%96%87%E6%A1%A3/%E5%AF%BC%E8%88%AA%E6%A0%8F1.png)
    
-      ![](C:\Users\Administrator\Desktop\web开发作业\实现文档\导航栏2.png)
+      ![](https://github.com/Hughshine/nku-calendar/blob/master/wiki%E8%B5%84%E6%BA%90/%E6%9D%8E%E7%91%9E%E5%B3%B0/%E5%AE%9E%E7%8E%B0%E6%96%87%E6%A1%A3/%E5%AF%BC%E8%88%AA%E6%A0%8F2.png)
    
       
    
    4. 从网上下载一些插件：
    
-      ![](C:\Users\Administrator\Desktop\web开发作业\实现文档\倒计时.png)
+      ![](https://github.com/Hughshine/nku-calendar/blob/master/wiki%E8%B5%84%E6%BA%90/%E6%9D%8E%E7%91%9E%E5%B3%B0/%E5%AE%9E%E7%8E%B0%E6%96%87%E6%A1%A3/%E5%80%92%E8%AE%A1%E6%97%B6.png)
    
       包括：倒计时插件，生日蛋糕的动态插件
    
@@ -34,7 +33,7 @@
    
    5. 南开祝福留言功能：
    
-      1. ![](C:\Users\Administrator\Desktop\web开发作业\实现文档\祝福留言功能.png)
+      1. ![](https://github.com/Hughshine/nku-calendar/blob/master/wiki%E8%B5%84%E6%BA%90/%E6%9D%8E%E7%91%9E%E5%B3%B0/%E5%AE%9E%E7%8E%B0%E6%96%87%E6%A1%A3/%E7%A5%9D%E7%A6%8F%E7%95%99%E8%A8%80%E5%8A%9F%E8%83%BD.png)
    
          板式借鉴了百年南开官网的样式
    
@@ -58,7 +57,7 @@
       
       2. 后台添加了留言管理功能：  
       这部分的管理功能因为只需要正常的增删改查，逻辑简单，所以只需要借助gii生成对应的MVC部分，增加左侧导航栏的导航按钮即可。  
-      ![](C:\Users\Administrator\Desktop\web开发作业\实现文档\后台留言管理.png)
+      ![](https://github.com/Hughshine/nku-calendar/blob/master/wiki%E8%B5%84%E6%BA%90/%E6%9D%8E%E7%91%9E%E5%B3%B0/%E5%AE%9E%E7%8E%B0%E6%96%87%E6%A1%A3/%E5%90%8E%E5%8F%B0%E7%95%99%E8%A8%80%E7%AE%A1%E7%90%86.png)
       
       
       
